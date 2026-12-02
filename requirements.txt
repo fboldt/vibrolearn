@@ -1,0 +1,8 @@
+numpy
+scikit-learn
+scipy
+requests
+rarfile
+PyWavelets
+matplotlib
+timed-decorator
