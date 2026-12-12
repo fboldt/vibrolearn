@@ -18,7 +18,7 @@ utilizado para aquisição dos dados.
 
 Figura 3 – CWRU: Equipamento para aquisição dos dados. 
 
-![Equipamento utilizado para a aquisição de dados da base CWRU](./cwru-equipamento.jpng)
+![Figura 3 – CWRU](./IMG_3019.jpeg)
 
 Fonte: Case Western Reserve University Bearing Data Center (CWRU, 2021)
 
