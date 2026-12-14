@@ -2,15 +2,15 @@
 
 A Universidade de Paderborn disponibilizou esta base como referência para pesquisas sobre monitoramento e diagnóstico de falhas em rolamentos. A bancada utilizada nos ensaios incluía um motor elétrico, um medidor de torque, um módulo para instalação do rolamento testado, um volante de inércia e um motor de carga.
 
-**Figura 4 – Equipamento de aquisição da base Paderborn**
+**Figura 1 – Equipamento de aquisição da base Paderborn**
 
-![Figura 4 – Paderborn](./IMG_3037.jpeg)
+![Figura 1 – Paderborn](./IMG_3037.jpeg)
 
 Fonte: Universidade de Paderborn (LESSMEIER et al., 2016).
 
 Os experimentos envolveram 32 rolamentos. Seis estavam em condição normal, 12 tinham danos introduzidos artificialmente e 14 apresentavam danos obtidos em ensaios de duração.
 
-**Tabela 8 – Rolamentos da base Paderborn**
+**Tabela 1 – Rolamentos da base Paderborn**
 
 | Rolamentos | Condição | Origem do dano |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Fonte: Universidade de Paderborn (LESSMEIER et al., 2016).
 
 Cada rolamento foi ensaiado em quatro condições de operação. Para cada combinação de rolamento e condição, foram registradas 20 aquisições de quatro segundos, a 64.000 amostras por segundo. Os registros foram disponibilizados em arquivos `.mat`.
 
-**Tabela 9 – Condições de operação da base Paderborn**
+**Tabela 2 – Condições de operação da base Paderborn**
 
 | Condição | Rotação (rpm) | Carga (N·m) | Força (N) |
 | ---: | ---: | ---: | ---: |
