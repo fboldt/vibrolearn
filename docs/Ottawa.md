@@ -4,9 +4,9 @@ A base Ottawa foi desenvolvida pelo Departamento de Engenharia Mecânica da Univ
 
 Os testes foram realizados em um simulador de falhas SpectraQuest MFS-PK5M. Um motor acionava o eixo e um inversor de frequência controlava sua velocidade. O eixo era apoiado por dois rolamentos ER16K. Um permanecia em condição normal e o outro era avaliado conforme a condição do ensaio. Um acelerômetro próximo ao rolamento testado media a vibração, enquanto um *encoder* registrava a velocidade de rotação.
 
-**Figura 5 – Equipamento de aquisição da base Ottawa**
+**Figura 1 – Equipamento de aquisição da base Ottawa**
 
-![Figura 5 – Ottawa](./IMG_3036.jpeg)
+![Figura 1 – Ottawa](./IMG_3036.jpeg)
 
 Fonte: Universidade de Ottawa (Huang e Baddour, 2018).
 
