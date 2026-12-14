@@ -2,9 +2,9 @@
 
 # CWRU
 
-A base de daados elaborada pela *Case Western University Bearing Data Center* é pública
+A base de dados elaborada pela *Case Western University Bearing Data Center* é pública
 e tornou-se uma das principais referências para o uso em aprendizado de máquina para
-detecção de falhas em rolamentos. Inicialmente os experimentos que são a fonte dos dados
+detecção de falhas em rolamentos. Inicialmente, os experimentos, que são a fonte dos dados,
 foram realizados para validar uma tecnologia desenvolvida pela universidade (IQ PreAlert,
 um sistema para verificação da condição dos rolamentos de motores). O experimento
 evoluiu para a criação de uma base de dados voltada para o desenvolvimento de novas
@@ -13,24 +13,24 @@ técnicas para diagnóstico da condição dos rolamentos dos motores.
 Os dados foram coletados utilizando um motor elétrico de 2 hp, um transdutor de torque,
 um dinamômetro e controles eletrônicos. O rolamento testado foi posicionado no eixo
 do motor. Falhas pontuais foram introduzidas nos rolamentos utilizando-se eletroerosão,
-com diâmetros de 0.007, 0.014, 0.021 e 0.028 polegadas. A Figura 3 exibe o equipamento
+com diâmetros de 0.007, 0.014, 0.021 e 0.028 polegadas. A Figura 1 exibe o equipamento
 utilizado para aquisição dos dados.
 
-Figura 3 – CWRU: Equipamento para aquisição dos dados. 
+Figura 1 – CWRU: Equipamento para aquisição dos dados. 
 
-![Figura 3 – CWRU](./IMG_3019.jpeg)
+![Figura 1 – CWRU](./IMG_3019.jpeg)
 
 Fonte: Case Western Reserve University Bearing Data Center (CWRU, 2021)
 
 A base é composta de sinais vibratórios adquiridos com acelerômetros anexados com
-bases magnéticas ao motor em três pontos:  * drive end, fan end*  e na base do motor. Os
+bases magnéticas ao motor em três pontos:  *drive end*, *fan end*  e na base do motor. Os
 dados foram coletados e posteriormente processados com o Matlab. Os arquivos estão
 disponibilizados no formato do Matlab (*.mat). As frequências de aquisição dos dados
 são de 48.000 Hz para o *drive end* e de 12.000 Hz para os demais. Dados de velocidade e
 de potência foram coletados com o transdutor de torque e registrados manualmente. Os
-dados foram registrados em 4 diferentes condições de trabalho, listadas na Tabela 5.
+dados foram registrados em 4 diferentes condições de trabalho, listadas na Tabela 1.
 
-Tabela 5 – Condições de Operação na Base de Dados CWRU
+Tabela 1 – Condições de Operação na Base de Dados CWRU
 
 | **Carga de motor (HP)** | **Velocidade de Aproximada**|
 | --- | ---| 
